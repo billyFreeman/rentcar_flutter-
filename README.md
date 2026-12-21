@@ -1,5 +1,10 @@
 # DriveOS AI
 
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
+[![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+
 DriveOS AI is a browser-based back office for a car-rental fleet: one dashboard for vehicles, customers, reservations, expenses, maintenance and risk. It is a front-end demo built with React and TypeScript that runs entirely on local mock data.
 
 > **Demo project.** Every vehicle, customer, reservation and payment in this repository is fake sample data. The app has no backend, stores nothing, and makes no external API calls.
@@ -13,7 +18,7 @@ DriveOS AI is a browser-based back office for a car-rental fleet: one dashboard 
 - **Customers** with driver profiles, risk score, blacklist flag, rental count and revenue history
 - **Fraud / risk analyzer**: a scripted demo flow that walks through registry checks and returns a verdict
 - **Reservations**: booking list plus a new-reservation flow with vehicle, dates and pricing
-- **Documents**: licence and ID capture with front/back photo steps and file selection (demo only, nothing is uploaded)
+- **Documents**: license and ID capture with front/back photo steps and file selection (demo only, nothing is uploaded)
 - **Finance**: expenses, invoices and payment-terminal entries
 - **GPS**: map-style view of vehicle positions, speed and geofence status
 - **Reports**: summary charts for fleet, revenue and expenses
@@ -41,7 +46,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:3000.
+Then open http://localhost:3000, set by the `dev` script in `package.json`.
 
 Other scripts:
 
@@ -72,7 +77,7 @@ assets/                static assets
 
 ## How this was built
 
-Built with AI assistance in Google AI Studio: the first version of the dashboard was generated there and then iterated on, reviewed and reorganised by hand. The Flutter files in `flutter_project/` are a partial extract of the mobile codebase shown in the app's mobile preview.
+Built with AI assistance in Google AI Studio: the first version of the dashboard was generated there and then iterated on, reviewed and reorganized by hand. The Flutter files in `flutter_project/` are a partial extract of the mobile codebase shown in the app's mobile preview.
 
 ## Screenshots
 
