@@ -27,7 +27,6 @@ DriveOS AI is a browser-based back office for a car-rental fleet: one dashboard 
 - **Notifications**: in-app feed and toast alerts
 - **Settings and profile**: light/dark theme, language switcher, demo profile
 - **Three languages**: English, French and Arabic, with right-to-left layout for Arabic
-- **Mobile preview** tab that shows a companion Flutter codebase (see `flutter_project/`)
 
 ## Stack
 
@@ -68,7 +67,6 @@ src/
   data/
     mockData.ts        sample vehicles, customers, reservations, expenses
     flutterCode.ts     Flutter source shown in the mobile preview tab
-flutter_project/       partial Flutter/Dart companion sample (theme, router, Dio client, models)
 index.html             Vite entry HTML
 vite.config.ts         Vite config (React and Tailwind plugins, path alias)
 metadata.json          AI Studio app metadata
@@ -77,8 +75,12 @@ assets/                static assets
 
 ## How this was built
 
-Built with AI assistance in Google AI Studio: the first version of the dashboard was generated there and then iterated on, reviewed and reorganized by hand. The Flutter files in `flutter_project/` are a partial extract of the mobile codebase shown in the app's mobile preview.
+Built with AI assistance in Google AI Studio: the first version of the dashboard was generated there and then iterated on, reviewed and reorganized by hand.
 
 ## Screenshots
 
 No screenshots are committed yet. Running the app locally and adding two images (dashboard and fleet) would make this page easier to scan.
+
+## Roadmap
+
+A Flutter companion app is under construction.
