@@ -1,0 +1,26 @@
+{
+  "name": "driveos-fleet-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MCP server that exposes the DriveOS AI car-rental fleet dataset as read-only tools",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "export-data": "node scripts/export-fleet-data.mjs",
+    "demo": "node scripts/demo-call.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^22.14.0",
+    "typescript": "^5.8.0"
+  }
+}
