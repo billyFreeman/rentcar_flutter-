@@ -9,6 +9,29 @@ DriveOS AI is a browser-based back office for a car-rental fleet: one dashboard 
 
 > **Demo project.** Every vehicle, customer, reservation and payment in this repository is fake sample data. The app has no backend, stores nothing, and makes no external API calls.
 
+## MCP server (TypeScript, with tests)
+
+[`mcp/`](mcp/) contains a hand-written **Model Context Protocol server**
+in TypeScript on the official MCP SDK: five read-only fleet tools
+(`list_vehicles`, `get_vehicle`, `check_availability`,
+`list_reservations`, `fleet_summary`) with zod input/output schemas,
+`structuredContent`, and read-only annotations, over the same fictional
+fleet data as the dashboard.
+
+It ships with **16 end-to-end tests** that drive the server through a
+real MCP client (in-memory transport), including error paths such as
+unknown vehicle ids and invalid date ranges. CI runs typecheck + tests
+on every change to `mcp/`.
+
+```bash
+cd mcp
+npm install
+npm test
+```
+
+See [`mcp/README.md`](mcp/README.md) for the tool reference,
+availability rules, and client wiring.
+
 ## Features
 
 - **Sign-in screen** with a tenant subdomain, email and password (demo entry point, no auth backend)
